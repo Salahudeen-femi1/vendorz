@@ -21,31 +21,30 @@ export default function FirstSlide() {
     const { formData, updateForm, nextStep } = useFormStore();
 
     const handleNext = () => {
-        if (!formData.business_registered) {
-            alert("Please select if your business is registered")
-            return
-        }
-        if (!formData.business_registered) {
-            alert("Please select if your business is registered")
-            return
-        }
+        // if (!formData.business_registered) {
+        //     alert("Please select if your business is registered")
+        //     return
+        // }
+        // if (!formData.business_registered) {
+        //     alert("Please select if your business is registered")
+        //     return
+        // }
 
-        if (!formData.registration_number) {
-            alert("Registration number is required")
-            return
-        }
+        // if (!formData.registration_number) {
+        //     alert("Registration number is required")
+        //     return
+        // }
 
-        if (!formData.cac_file || !formData.logo_file) {
-            alert("Please upload both CAC/SMEDAN and Logo files")
-            return
-        }
+        // if (!formData.cac_file || !formData.logo_file) {
+        //     alert("Please upload both CAC/SMEDAN and Logo files")
+        //     return
+        // }
         nextStep()
     }
 
     return (
-        <div className='flex flex-col gap-5'>
+        <div className='flex flex-col gap-3'>
             <div>
-
                 <Label className='mb-2'>Is your business registered</Label>
                 <Select
                     name="business_registered"
@@ -56,7 +55,7 @@ export default function FirstSlide() {
                         <SelectValue placeholder="Choose" />
                     </SelectTrigger>
                     <SelectContent>
-                        <SelectItem value="yes">Yes</SelectItem>
+                        <SelectItem value="yes">Yes</SelectItem> 
                         <SelectItem value="no">No</SelectItem>
                     </SelectContent>
                 </Select>
@@ -68,14 +67,14 @@ export default function FirstSlide() {
                 )}
             </div>
 
-            <div className="grid w-full sm:w-[450px] md:w-full items-center gap-3">
+            <div className="grid w-full sm:w-[450px] md:w-full items-center gap-2">
                 <Label htmlFor="number">Kindly input your registration number</Label>
                 <Input type="text" placeholder="Enter number" required
                     onChange={(e) => updateForm({ registration_number: e.target.value })}
                 />
             </div>
 
-            <div className="grid w-full sm:w-[450px] md:w-full items-center gap-3">
+            <div className="grid w-full sm:w-[450px] md:w-full items-center gap-2">
                 <Label htmlFor="file">CAC/SMEDAN</Label>
                 <Input
                     id="file"
@@ -90,7 +89,7 @@ export default function FirstSlide() {
                 />
             </div>
 
-            <div className="grid w-full sm:w-[450px] md:w-full items-center gap-3">
+            <div className="grid w-full sm:w-[450px] md:w-full items-center gap-2">
                 <Label htmlFor="file">Logo</Label>
                 <Input
                     id="file"

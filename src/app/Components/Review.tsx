@@ -19,7 +19,7 @@ export default function Review() {
     const { formData, updateForm } = useFormStore();
 
     return (
-        <div className='flex flex-col gap-3'>
+        <div className='flex flex-col gap-2'>
             <div>
 
                 <Label className='mb-2'>have you ever had a bad review?</Label>

@@ -38,7 +38,7 @@ export default function RootLayout({
           </div>
 
           <div className=" fixed z-50 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[95%] max-w-lg
-           md:max-w-l lg:max-w-2xl xl:max-w-4xl h-auto max-h-[100vh] bg-white shadow-sm p-4 sm:p-6 md:p-8 
+            h-auto md:max-h-[100vh] bg-white shadow-sm p-4 sm:p-6 md:p-8 
            flex flex-col space-y-4">
             <Status />
             {children}

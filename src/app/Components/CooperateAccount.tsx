@@ -18,7 +18,7 @@ export default function CooperateAccount() {
     const { formData, updateForm } = useFormStore();
 
     return (
-        <div className='flex flex-col gap-3'>
+        <div className='flex flex-col gap-2'>
             <Label>Do you have a cooperate account for your business(es)</Label>
             <Select
                 name="corporate_account" // Changed name to be more descriptive

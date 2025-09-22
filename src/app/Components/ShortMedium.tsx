@@ -31,7 +31,7 @@ export function ShortMedium() {
   }
 
   return (
-    <div className="mt-4 flex flex-col gap-3">
+    <div className="mt-4 flex flex-col gap-2">
       <Label>Which of the following is one of your short-medium plans for your busiiness. Click all all that aplly.</Label>
       <Popover>
         <PopoverTrigger asChild>

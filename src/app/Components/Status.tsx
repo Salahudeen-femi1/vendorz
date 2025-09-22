@@ -12,15 +12,15 @@ export default function Status() {
 
   const steps = [1, 2, 3]
   return (
-    <div className='flex flex-col gap-5'>
+    <div className='flex flex-col gap-4'>
 
       <div className='flex gap-5 items-center justify-center'>
         {steps.map((s, i) => (
           <React.Fragment key={s}>
             {/* Circle */}
             <div
-              className={`w-8 h-8 flex items-center justify-center rounded-full 
-              ${s <= step ? "bg-[#54AAAA] text-white" : "bg-gray-300 text-black"}`}
+              className={`w-9 h-8 flex items-center justify-center rounded-full 
+              ${s <= step ? "bg-[#54AAAA] text-white font-semibold" : "bg-gray-300 text-black font-semibold"}`}
             >
               {s}
             </div>
